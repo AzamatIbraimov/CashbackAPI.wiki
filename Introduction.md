@@ -1,5 +1,3 @@
-INTRODUCTION
-
 This project is based on developing a Cashback bonus system due Nurtelecom "Intern labs O!" internship.
 
 This application consists of REST API and admin panel.
