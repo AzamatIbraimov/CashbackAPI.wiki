@@ -11,4 +11,3 @@ Author: Azamat Ibraimov COM-18
 
 Bishkek 2020
 
-***
