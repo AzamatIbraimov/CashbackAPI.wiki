@@ -7,4 +7,3 @@ Other interns created a client application(we use JWT tokens to interact with ea
 
 ![](https://www.kindpng.com/picc/m/421-4210175_rest-api-diagram-hd-png-download.png)
 
-***
