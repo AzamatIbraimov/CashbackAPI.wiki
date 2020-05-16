@@ -4,5 +4,5 @@
 ### [Entity-relationship-diagram](Entity-relationship-diagram)	 
 ### [Spring model dependencies](Spring-model-dependencies)	 
 ### [How to start?](How-to-start%3F)	 
-### [How to use?](How-to-use%3F)	
+### [How to use?](How to use%3F)	
 ### [Useful links](Useful-links)	 
