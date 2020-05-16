@@ -1,4 +1,3 @@
-# How to use
 First thing you see is login screen:
 
 ![](https://sun9-68.userapi.com/c858524/v858524186/1936ed/XrbnF2OpKkU.jpg)
