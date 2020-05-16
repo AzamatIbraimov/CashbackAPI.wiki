@@ -5,7 +5,7 @@ Stack of technologies I used:
 
 * Spring boot - WEB framework
 
-<img src="https://habrastorage.org/getpro/habr/post_images/0b9/a59/beb/0b9a59beb68a5d6c439c60f38c753342.png" width="500" height="400">
+<img src="https://habrastorage.org/getpro/habr/post_images/0b9/a59/beb/0b9a59beb68a5d6c439c60f38c753342.png" width="500" height="200">
 
 * PostgreSQL - database
 
