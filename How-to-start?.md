@@ -1,4 +1,3 @@
-# How to start?
 Here is quick tutorial of running this application on your computer.
  
 * Clone this Github repository
